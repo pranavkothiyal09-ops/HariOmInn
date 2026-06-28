@@ -1,0 +1,6 @@
+{
+  "name": "Hari Om Inn",
+  "description": "Premium hotel website for Hari Om Inn boutique hotel, featuring elegant room listings, amenities, booking widgets, and detailed hospitality info.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
